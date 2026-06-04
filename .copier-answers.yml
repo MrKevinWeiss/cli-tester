@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: v0.0.6
+_src_path: gh:lobaro/template-python
+author: Kevin Weiss
+author_email: weiss.kevin604@gmail.com
+copyright_date: '2026'
+description: A CLI tester and documentation generator
+has_cli: false
+module: clitag
+package: clitag
+private_deps: false
+project: CLI Tester and Generator
+project_type: python-lob
+repo: cli-tester-and-generator
+short_name: clitag
+url: https://github.com/MrKevinWeiss/cli-tester-and-generator
